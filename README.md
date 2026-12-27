@@ -561,6 +561,7 @@
 
 ## TypeScript 
 
+- [boraiks/circuitplan.com](https://github.com/boraiks/circuitplan.com) - Snap your schematic. Build it on a breadboard, step by step.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - The open-source CapCut alternative
 - [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume) - free online AI resume editor，the only official website is  https://magicv.art
